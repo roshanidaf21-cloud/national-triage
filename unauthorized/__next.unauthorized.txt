@@ -1,0 +1,5 @@
+1:"$Sreact.fragment"
+2:I[23764,["/National_Triage_Command_AI/_next/static/chunks/212bbenogk-l6.js","/National_Triage_Command_AI/_next/static/chunks/3flyv26cbkrj6.js"],"default"]
+3:I[58600,["/National_Triage_Command_AI/_next/static/chunks/212bbenogk-l6.js","/National_Triage_Command_AI/_next/static/chunks/3flyv26cbkrj6.js"],"default"]
+4:[]
+0:{"rsc":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]]}],"isPartial":false,"staleTime":300,"varyParams":"$W4","buildId":"WLJ6SUIzszJP6wMZetwbQ"}
